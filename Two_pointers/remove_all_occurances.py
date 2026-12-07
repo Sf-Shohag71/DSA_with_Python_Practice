@@ -18,5 +18,5 @@ def remove_element(arr, ele):
 arr = [0, 1, 3, 0, 2, 2, 4, 2]
 ele = 2
 k = remove_element(arr, ele)
-print(f"After remove {ele} from list: ", k)
-print("Remaining elements: ", arr[:k])
+print(f"After remove {ele} from list: ", k) # After remove 2 from list:  5
+print("Remaining elements: ", arr[:k])      # Remaining elements:  [0, 1, 3, 0, 4]
